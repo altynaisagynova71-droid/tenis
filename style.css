@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.two{
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    
+}
+.fore{
+    position: relative;
+    margin-top: 50px;
+    margin-left: 200px;
+}
+.five{
+    position: relative;
+    color: white;
+    display: flex;
+    gap: 50px;
+    margin-top: 50px;
+    margin-left: 50px;
+}
+.tree{
+    display: flex;
+    
+}
+.six{
+    position: relative;
+    color: white;
+    margin-top: 100px;
+    margin-left: 300px;
+    
+}
+.seven{
+    padding-top: 50px;
+}
+.block{
+    background-color: #8D86C9;
+    height: 115px;
+    width:  300px;
+    color: white;
+    text-align: center;
+
+    
+}
+.box{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    margin-top: 136px;
+    gap: 20px;
+}
+.img2{
+    position: relative;
+}
+.h2{
+    position: absolute;
+    margin-bottom:100px ; 
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+.img10{
+    height: 487px;
+    padding-top: 150px;
+    
+}
+.box3{
+
+    text-align: center;
+}
+.yellow{
+    background-color: #F7ECE1;
+    height: 590px;
+    width: 500px;
+    padding-left: 20px;
+    
+    
+}
+.box13{
+    display: flex;
+    padding-top: 100px;
+    justify-content: center;
+    
+    
+}
+.imde{
+    margin-top: 50px;
+}
+li{
+    margin-top: 20px;
+}
+.h33{
+    margin-top: 20px;
+}
+.h11{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.card6{
+    display: flex;
+    justify-content: center;
+    height: 500px;
+    margin-top: 150px;
+}
+.end11{
+    background-color: #8D86C9;
+    color: white;
+    height: 50px;
+
+    width: 300px;
+    margin-top: 50px;
+}
+.end1{
+    margin-top: 200px;
+    display: f;
+}
+.end0{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+.imgend{
+    height: 450px;
+    margin-top: 200px;
+}
+.end100{
+    width: 100%;
+    background-color: #F7ECE1;
+    color: black;
+    height: 100px;
+    margin-top: 300px;
+    display: flex;
+    gap: 50px;
+    text-align: center;
+    justify-content: center;
+    padding-top: 30px;
+}
