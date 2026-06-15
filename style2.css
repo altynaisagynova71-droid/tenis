@@ -1,0 +1,66 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.o{
+
+    position: absolute;
+    
+}
+.fore{
+    position: relative;
+    margin-top: 50px;
+    margin-left: 200px;
+}
+.five{
+    position: relative;
+    color: white;
+    display: flex;
+    gap: 50px;
+    margin-top: 50px;
+    margin-left: 50px;
+}
+.tree{
+    display: flex;
+    
+}
+.o{
+    width: 1536px;
+}
+.caard{
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+    margin-top: 200px;
+}
+.caad{
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+    margin-top: 100px;    
+}
+.cnop{
+    justify-content: center;
+    margin-top: 200px;
+    text-align: center;
+}
+button{
+    height: 50px;
+    width: 150px;
+    color: white;
+    background-color: #8D86C9;
+    border-radius: 115px;
+    
+}
+.end100{
+    width: 100%;
+    background-color: #F7ECE1;
+    color: black;
+    height: 100px;
+    margin-top: 300px;
+    display: flex;
+    gap: 50px;
+    text-align: center;
+    justify-content: center;
+    padding-top: 30px;
+}

@@ -136,3 +136,16 @@ li{
     justify-content: center;
     padding-top: 30px;
 }
+button{
+    height: 50px;
+    width: 150px;
+    color: white;
+    background-color: #8D86C9;
+    border-radius: 115px;
+    
+}
+.cnop{
+    justify-content: center;
+    margin-top: 200px;
+    text-align: center;
+}

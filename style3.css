@@ -1,0 +1,101 @@
+*{
+    margin: 0;padding: 0;
+}
+.o{
+
+    position: absolute;
+    
+}
+.fore{
+    position: relative;
+    margin-top: 50px;
+    margin-left: 200px;
+}
+.five{
+    position: relative;
+    color: white;
+    display: flex;
+    gap: 50px;
+    margin-top: 50px;
+    margin-left: 50px;
+}
+.tree{
+    display: flex;
+    
+}
+.o{
+    width: 1521px;
+}
+.oon{
+    margin-left: 200px;
+    margin-top: 300px;
+    height: 400px;
+
+}
+.yellow{
+    background-color: #F7ECE1;
+    height: 590px;
+    width: 500px;
+    padding-left: 20px;
+
+    
+    
+}
+.box13{
+    display: flex;
+    padding-top: 100px;
+    justify-content: center;
+    
+    
+}
+.h33{
+    margin-top: 20px;
+}
+.h11{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.p{
+    padding-top: 20px;
+}
+.end{
+    display: flex;
+    justify-content: center;
+    gap: 400px;
+    padding-top: 100px;
+    
+}
+.pp{
+    margin-top: 40px;
+}
+.ppp{
+    margin-top: 40px;
+}
+h3{
+    margin-top: 40px;
+}
+.end100{
+    width: 100%;
+    background-color: #F7ECE1;
+    color: black;
+    height: 100px;
+    margin-top: 300px;
+    display: flex;
+    gap: 50px;
+    text-align: center;
+    justify-content: center;
+    padding-top: 30px;
+}
+.cnop{
+    justify-content: center;
+    margin-top: 200px;
+    text-align: center;
+}
+button{
+    height: 50px;
+    width: 150px;
+    color: white;
+    background-color: #8D86C9;
+
+    
+}
